@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Sarah Penry</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Raleway">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<style>
+body, h1 {
+    font-family: "Raleway", Arial, sans-serif;
+  }
+
+  h1 {
+    letter-spacing: 6px;
+  }
+
+  .w3-row-padding img {
+    margin-bottom: 12px;
+  }
+</style>
+</head>
+<body>
+
+<!-- !PAGE CONTENT! -->
+<div class="w3-content" style="max-width:1500px">
+
+<!-- Header -->
+<header class="w3-panel w3-center" style="padding:128px 16px">
+  <h1 class="w3-xlarge">UNC STUDENT</h1>
+  <h1>Sarah Penry</h1>
+  
+  <div class="w3-padding-32">
+    <div class="w3-bar w3-border">
+    <a href="about.html" class="w3-button w3-blue w3-margin">About Me</a>
+    <a href="classes.html" class="w3-button w3-green w3-margin">Classes</a>
+    <a href="interests.html" class="w3-button w3-purple w3-margin">Interests</a>
+    </div>
+  </div>
+</header>
+</div>
+
+  
+<!-- Photo section -->
+<div class="w3-row-padding" style="margin-bottom:64px">
+  <div class="w3-third">
+    <img src="pictures/penry_sis_pic.jpg" alt = "Sarah and her little sister" style="width:100%">
+    <img src="pictures/parents_sarah.jpg" alt ="Sarah and her parents" style="width:100%">
+  </div>
+
+  <div class="w3-third">
+    <img src="pictures/sarah_fh.jpg" alt = "Sarah playing Field Hockey" style="width:100%">
+    <img src="pictures/riley_sarah.jpg" alt = "Sarah with Riley" style="width:100%">
+  </div>
+
+  <div class="w3-third">
+    <img src="pictures/actual_friends.jpg" alt = "Sarah with her friends" style="width:100%">
+    <img src="pictures/art_sarah.jpg" alt = "Sarah teaching art" style="width:100%">
+  </div>
+</div>
+
+ <!-- Contact Section THIS IS SERVERSIDE SCRIPT -->
+<section id="contact" class="w3-container w3-padding-32">
+  <div class="w3-content w3-center">
+    <h2 style="color: white;">Contact Me</h2>
+    <p style="color: white;">Fill out the form below to reach me:</p>
+  <iframe
+  src="https://docs.google.com/forms/d/e/1FAIpQLSeERB1BTDDJwttSwtXid3LIZlrpXbpU2a3HrvoXcV-3UQJbXA/viewform?usp=dialog"
+  width="640"
+  height="554"
+  style="border: none; margin: 0; padding: 0;"
+  title="Contact Form"
+  loading="lazy"
+>
+</iframe>
+
+  </div>
+</section>
+
+<h2>What time is it?</h2> <!-- THIS IS DYNAMIC HTML! CLIENTSIDE SCRIPT!-->
+    <button type="button" onclick="document.getElementById('demo').innerHTML = Date()">
+      Click me to see current date
+    </button>
+    <p id="demonstration"></p>
+  
+<h2>Last Updated </h2> <!-- THIS IS DYNAMIC HTML!!-->
+    <button type="button" onclick="document.getElementById('demo').innerHTML = document.lastModified">
+      Click me to see when this was last updated
+    </button>
+    <p id="demo"></p>
+
+<!-- Footer -->
+<footer class="w3-container w3-padding-64 w3-light-grey w3-center w3-large"> 
+  <i class="fa fa-facebook-official w3-hover-opacity"></i>
+  <i class="fa fa-instagram w3-hover-opacity"></i>
+  <i class="fa fa-snapchat w3-hover-opacity"></i>
+  <i class="fa fa-pinterest-p w3-hover-opacity"></i>
+  <i class="fa fa-twitter w3-hover-opacity"></i>
+  <i class="fa fa-linkedin w3-hover-opacity"></i>
+  <p>Powered by <a href="https://www.w3schools.com/w3css/default.asp" target="_blank" class="w3-hover-text-green">w3.css</a></p>
+</footer>
+
+
+
+</body>
+</html>

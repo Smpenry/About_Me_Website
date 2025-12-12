@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" >
+  <title>Classes - Sarah Penry</title>
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css">
+  <style>
+body, h1 {
+    font-family: "Raleway", Arial, sans-serif;
+  }
+
+  h1 {
+    letter-spacing: 6px;
+  }
+
+  .w3-row-padding img {
+    margin-bottom: 12px;
+  }
+</style>
+</head>
+<body>
+
+  <div class="w3-container w3-green">
+    <h1>My Courses - Fall 2025</h1>
+  </div>
+
+<!--This takes the user to the class pages-->
+  <div class="w3-container">
+    <ul>
+      <li><a href="https://ils.unc.edu/~bergr/courses/2025-6_fall/inls161-001/index.html" target="_blank">INLS 161 - Tools for Information Literacy</a></li>
+      <li><a href="https://uncch.instructure.com/courses/93897" target="_blank">GEOG 215 - Spatial Data Science (Canvas)</a></li>
+      <li><a href="https://uncch.instructure.com/courses/91803" target="_blank">POLI 281 - Data in Politics (Canvas)</a></li>
+      <li><a href="https://uncch.instructure.com/courses/100345" target="_blank">ARTS 106 - Data Structures (Canvas)</a></li>
+      <li><a href="https://uncch.instructure.com/courses/97457" target="_blank">INLS 560 - Programming for Information Professionals (Canvas)</a></li>
+    </ul>
+
+    <p><a href="index.html">← Back to Home</a></p>
+  </div>
+
+<!-- this returns the user to about me!-->
+    <p><a href="about.html">about me!</a></p>
+  </div>
+
+<!-- this returns the user to interests!-->
+    <p><a href="interests.html">my interests!</a></p>
+  </div>
+
+  <h2>Last Updated </h2> <!-- THIS IS DYNAMIC HTML!!-->
+    <button type="button" onclick="document.getElementById('demo').innerHTML = document.lastModified">
+      Click me to see when this was last updated
+    </button>
+    <p id="demo"></p>
+    
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" >
+  <title>About Me - Sarah Penry</title>
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css">
+  <style>
+body, h1 {
+    font-family: "Raleway", Arial, sans-serif;
+  }
+
+  h1 {
+    letter-spacing: 6px;
+  }
+
+  .w3-row-padding img {
+    margin-bottom: 12px;
+  }
+</style>
+</head>
+<body>
+
+  <div class="w3-container w3-blue">
+    <h1>About Me</h1>
+  </div>
+
+  <!--This has my resume and basic information-->
+  <div class="w3-container">
+    <p>Hello! I'm Sarah Penry, a student at UNC Chapel Hill studying Information Science and Studio Art! So far I have taken classes in data science, coding, art history, video making, and more! In these classes, I have made presentations of what factors most impact win percentage in college basketball; I have examined the difference in tuituion and total costs of UNC versus Duke, I have created maps showing counties where wealth is concentrated in North Carolina, and more! In my extracurriculars, I am part of one organization at UNC: Pi Beta Phi, which specializes in children's literacy. </p>
+
+    <p>Download my résumé: 
+      <a href="Sarah_Penry_Resume_INLS.pdf" class="w3-button w3-blue">Résumé (PDF)</a>
+    </p>
+
+    <p><a href="index.html">← Back to Home</a></p>
+  </div>
+
+<!-- this returns the user to interests-->
+    <p><a href="interests.html">my interests!</a></p>
+  </div>
+
+<!-- this returns the user to classes!-->
+    <p><a href="classes.html">my classes!</a></p>
+  </div>
+
+<h2>Last Updated </h2> <!-- THIS IS DYNAMIC HTML!!-->
+    <button type="button" onclick="document.getElementById('demo').innerHTML = document.lastModified">
+      Click me to see when this was last updated
+    </button>
+    <p id="demo"></p>
+
+</body>
+</html>
